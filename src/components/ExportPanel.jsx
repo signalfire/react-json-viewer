@@ -290,10 +290,10 @@ const ExportPanel = ({ data, fileName = 'data' }) => {
           
           <div className="export-actions">
             <button onClick={copyToClipboard} className="action-btn secondary">
-              📋 Copy to Clipboard
+              📋 Copy
             </button>
             <button onClick={handleExport} className="action-btn primary">
-              💾 Download File
+              💾 Download
             </button>
           </div>
         </div>
