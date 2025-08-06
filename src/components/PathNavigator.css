@@ -1,0 +1,332 @@
+.path-navigator {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 16px;
+  margin-bottom: 20px;
+}
+
+.path-controls {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+.nav-buttons {
+  display: flex;
+  gap: 4px;
+}
+
+.nav-btn {
+  background: #f8f9fa;
+  border: 1px solid #dee2e6;
+  border-radius: 4px;
+  padding: 6px 10px;
+  cursor: pointer;
+  font-size: 14px;
+  color: #495057;
+  transition: all 0.2s ease;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav-btn:hover:not(:disabled) {
+  background: #e9ecef;
+  color: #212529;
+}
+
+.nav-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.path-breadcrumb {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  background: #f8f9fa;
+  border-radius: 6px;
+  padding: 8px 12px;
+  overflow-x: auto;
+  font-family: 'Monaco', 'Menlo', 'Ubuntu Mono', monospace;
+  font-size: 13px;
+}
+
+.breadcrumb-item {
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+}
+
+.breadcrumb-btn {
+  background: transparent;
+  border: none;
+  color: #007bff;
+  cursor: pointer;
+  padding: 4px 6px;
+  border-radius: 3px;
+  transition: all 0.2s ease;
+  font-family: inherit;
+  font-size: inherit;
+}
+
+.breadcrumb-btn:hover {
+  background: rgba(0, 123, 255, 0.1);
+  color: #0056b3;
+}
+
+.breadcrumb-btn.active {
+  background: #007bff;
+  color: white;
+  font-weight: 500;
+}
+
+.separator {
+  margin: 0 4px;
+  color: #6c757d;
+}
+
+.path-actions {
+  display: flex;
+  gap: 4px;
+}
+
+.action-btn {
+  background: #f8f9fa;
+  border: 1px solid #dee2e6;
+  border-radius: 4px;
+  padding: 6px 10px;
+  cursor: pointer;
+  font-size: 12px;
+  color: #6c757d;
+  transition: all 0.2s ease;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.action-btn:hover {
+  background: #e9ecef;
+  color: #495057;
+}
+
+.path-input-section {
+  border-top: 1px solid #e9ecef;
+  padding-top: 12px;
+}
+
+.path-input-wrapper {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.path-input {
+  flex: 1;
+  padding: 8px 12px;
+  border: 2px solid #e9ecef;
+  border-radius: 4px;
+  font-size: 13px;
+  font-family: 'Monaco', 'Menlo', 'Ubuntu Mono', monospace;
+  background: #f8f9fa;
+  transition: border-color 0.2s ease;
+}
+
+.path-input:focus {
+  outline: none;
+  border-color: #007bff;
+  background: white;
+}
+
+.path-input::placeholder {
+  color: #6c757d;
+  font-style: italic;
+}
+
+.go-btn {
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 8px 16px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.go-btn:hover {
+  background: #0056b3;
+}
+
+.suggestions {
+  background: #f8f9fa;
+  border-radius: 6px;
+  padding: 12px;
+}
+
+.suggestions-label {
+  font-size: 12px;
+  color: #6c757d;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.suggestions-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.suggestion-btn {
+  background: white;
+  border: 1px solid #dee2e6;
+  border-radius: 3px;
+  padding: 4px 8px;
+  cursor: pointer;
+  font-size: 11px;
+  color: #495057;
+  transition: all 0.2s ease;
+  font-family: 'Monaco', 'Menlo', 'Ubuntu Mono', monospace;
+}
+
+.suggestion-btn:hover {
+  background: #007bff;
+  color: white;
+  border-color: #007bff;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .path-navigator {
+    padding: 12px;
+    margin-bottom: 16px;
+  }
+  
+  .path-controls {
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .nav-buttons {
+    justify-content: center;
+  }
+  
+  .path-breadcrumb {
+    order: -1;
+  }
+  
+  .path-actions {
+    justify-content: center;
+  }
+  
+  .suggestions-list {
+    justify-content: center;
+  }
+}
+
+/* Dark theme support */
+@media (prefers-color-scheme: dark) {
+  .path-navigator {
+    background: #2d2d2d;
+    color: #e0e0e0;
+  }
+  
+  .nav-btn {
+    background: #404040;
+    border-color: #555555;
+    color: #e0e0e0;
+  }
+  
+  .nav-btn:hover:not(:disabled) {
+    background: #555555;
+    color: #ffffff;
+  }
+  
+  .path-breadcrumb {
+    background: #404040;
+  }
+  
+  .breadcrumb-btn {
+    color: #4fc3f7;
+  }
+  
+  .breadcrumb-btn:hover {
+    background: rgba(79, 195, 247, 0.2);
+    color: #29b6f6;
+  }
+  
+  .breadcrumb-btn.active {
+    background: #4fc3f7;
+    color: #1a1a1a;
+  }
+  
+  .separator {
+    color: #bdbdbd;
+  }
+  
+  .action-btn {
+    background: #404040;
+    border-color: #555555;
+    color: #bdbdbd;
+  }
+  
+  .action-btn:hover {
+    background: #555555;
+    color: #e0e0e0;
+  }
+  
+  .path-input-section {
+    border-top-color: #404040;
+  }
+  
+  .path-input {
+    background: #1a1a1a;
+    border-color: #404040;
+    color: #e0e0e0;
+  }
+  
+  .path-input:focus {
+    border-color: #4fc3f7;
+    background: #2d2d2d;
+  }
+  
+  .path-input::placeholder {
+    color: #bdbdbd;
+  }
+  
+  .go-btn {
+    background: #4fc3f7;
+    color: #1a1a1a;
+  }
+  
+  .go-btn:hover {
+    background: #29b6f6;
+  }
+  
+  .suggestions {
+    background: #404040;
+  }
+  
+  .suggestions-label {
+    color: #bdbdbd;
+  }
+  
+  .suggestion-btn {
+    background: #2d2d2d;
+    border-color: #555555;
+    color: #e0e0e0;
+  }
+  
+  .suggestion-btn:hover {
+    background: #4fc3f7;
+    color: #1a1a1a;
+    border-color: #4fc3f7;
+  }
+}
